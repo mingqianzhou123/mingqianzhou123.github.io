@@ -12,15 +12,16 @@ redirect_from:
 
 Hi, I'm **Mingqian Zhou (周鸣谦)**. My research is driven by a simple question: how can algorithms leave the screen and make intelligent, reliable decisions in the physical world? I am particularly interested in enabling humanoid robots to perform useful tasks in unstructured real-world environments, which brings my work to the intersection of humanoid whole-body control, sim-to-real reinforcement learning, and action-grounded 3D scene understanding.
 
-I am currently a Research Engineer at [MMLab@NTU](https://www.mmlab-ntu.com/), Nanyang Technological University, working with [Prof. Chen Change Loy](https://www.mmlab-ntu.com/person/ccloy/). Before that, I completed my MPhil in Advanced Computer Science at the University of Cambridge, where I worked with [Prof. Pietro Liò](https://www.cl.cam.ac.uk/~pl219/) on functional 3D scene-graph grounding, and completed my dissertation with [Prof. Amanda Prorok](https://www.proroklab.org/people/amanda-prorok/) on generalist multi-agent reinforcement learning. Before Cambridge, I spent my final undergraduate year as a research assistant in [Prof. Renjing Xu](https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=97)'s group at HKUST (Guangzhou), which opened the door to humanoid robotics for me and turned my long-standing fascination with embodied intelligence into a concrete research direction.
+I am currently a Research Engineer at [MMLab@NTU](https://www.mmlab-ntu.com/), Nanyang Technological University, working with [Prof. Chen Change Loy](https://www.mmlab-ntu.com/person/ccloy/). I also lead a project with Prof. José Hernández-Orallo at Cambridge’s Leverhulme Centre for the Future of Intelligence on predicting how robot policies will perform on unseen tasks. I completed my MPhil in Advanced Computer Science at the University of Cambridge, where I worked with [Prof. Pietro Liò](https://www.cl.cam.ac.uk/~pl219/) on functional 3D scene-graph grounding, and completed my dissertation with [Prof. Amanda Prorok](https://www.proroklab.org/people/amanda-prorok/) on generalist multi-agent reinforcement learning. I began working on humanoid robots in my final undergraduate year as a research assistant in [Prof. Renjing Xu](https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=97)'s group at HKUST (Guangzhou), and continued this work remotely during my MPhil.
 
 I received my BEng in Robotics Engineering from Northwestern Polytechnical University (NWPU), ranking **1st out of 345** students. During my undergraduate years, I was deeply involved in robotics competitions and real-world robot development, including RoboCup China, and served as captain of the rescue-robotics team at our robotics base. These experiences shaped my belief that impactful robotics research should not only produce elegant models, but also systems that work when the world becomes messy.
 
 My CV is available [**here**](/images/Mingqian_Zhou_CV.pdf).
 
 # 🔥 News
+- *2026.11*: &nbsp; We released [Embo-Harness](https://arxiv.org/abs/2611.31201), a study of how frontier models control robots, and [Tacinf](https://arxiv.org/abs/2611.29240), a tactile sensing and learning platform for manipulation.
+- *2026.11*: &nbsp; [Kimodo-Policy](https://arxiv.org/abs/2611.11554) is on arXiv, with [code and evaluation resources](https://github.com/kimodo-policy/kimodo-policy).
 - *2026.10*: &nbsp; Joined **MMLab@NTU** as a Research Engineer, working with Prof. Chen Change Loy.
-- *2026.10*: &nbsp;🎉 Kimodo-Policy preprint released ([project page](https://kimodo-policy.github.io/script/)).
 - *2026.09*: &nbsp; LumiBench, a benchmark for illumination robustness in robotic manipulation, submitted and under review.
 - *2026.05*: &nbsp; GEAR, my first-author work on functional 3D scene-graph grounding, is in preparation (target: IEEE RA-L).
 - *2026.03*: &nbsp;🎉 Dream2Act preprint released on **arXiv** ([arXiv:2603.19709](https://arxiv.org/abs/2603.19709)).
@@ -30,18 +31,50 @@ My CV is available [**here**](/images/Mingqian_Zhou_CV.pdf).
 # 📝 Papers & Preprints
 {: #publications}
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/embo-harness.webp' alt="Franka arm holding a pen over a drawing board" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness**
+
+Xiao-Ming Wu, Kang Liao, Yuexiao Ma, Taolin Zhang, **<u>Mingqian Zhou</u>**, Nuo Chen, Ziming Li, Yihang Luo, Rui Li, Zhonghua Wu, Tianyu Xie, Xiawu Zheng, Zhongang Cai, Zhi Hou, Chen Change Loy
+
+*arXiv preprint, 2026 · Under review at CVPR 2027*
+
+<a href="https://dravenalg.github.io/projects/Embo-Harness/" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">🌐 Project Page</a><a href="https://arxiv.org/abs/2611.31201" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">📄 arXiv</a><a href="https://github.com/DravenALG/Embo-Harness" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">💻 Code</a>
+
+- How should a frontier model see, plan and act when it controls a robot? We varied its camera views, action representation and tool access. The resulting system achieved an **83.3%** success rate on RoboLab-120.
+- **My contribution:** I ran all the real-robot experiments on a Franka arm. Using camera feedback and arm and gripper tools, the system completed **15 of 20 zero-shot trials** across block stacking, fruit packing, dish washing and flower arranging.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/tacinf.webp' alt="Two views of the Tacumi handheld gripper used to collect tactile demonstrations" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Tacinf: A Unified Tactile Infrastructure for Robot Manipulation**
+
+Qiwei Wu\*, Xiangyu Chen\*, Xin Xiang\*, Rui Zhang\*, Yihang Kang, Weiran Chen, Zikang Xie, Yangfan Li, Tao Wang, Xiangzheng Wang, Tianyi Bi, Zhiyan Zhang, Xianpeng Wang, **<u>Mingqian Zhou</u>**, Yan Yu, Chuanyu Li, Wenjie Zhang, Tao Li, Weihua Zhang, Renjing Xu, Junjie Lai &nbsp;<span style="font-size:.88em;color:#777;">(\*equal contribution)</span>
+
+*NVIDIA Technical Report, 2026*
+
+<a href="https://tacinf.github.io/" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">🌐 Project Page</a><a href="https://arxiv.org/abs/2611.29240" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">📄 arXiv</a>
+
+- Tacinf combines touch, vision and language so a robot can learn both how to move and how firmly to grasp. With object positions and instances varied, adding simulated data and handheld demonstrations to teleoperation data raised mean real-robot task success from **20% to 60%**.
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/kimodo.png' alt="Kimodo-Policy" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**Kimodo-Policy: From Text-to-Motion Generators to Humanoid Vision-Language-Action Policies**
+**Kimodo-Policy: Learning Kinematic Action Models for Humanoid Loco-Manipulation**
 
 Yunheng Wang\*, Jiaxi Zhang\*, Wei Lu\*, Yuetong Fang, Taowen Wang, Yixiao Feng, Shuning Zhang, Junzhe Xu, Yichi Wang, Zizhao Yuan, Kailun Huang, Lusong Li, **<u>Mingqian Zhou</u>**, Zecui Zeng, Renjing Xu &nbsp;<span style="font-size:.88em;color:#777;">(\*equal contribution; Zecui Zeng and Renjing Xu, corresponding authors)</span>
 
-*arXiv preprint 2026*
+*arXiv preprint, 2026 · Under review at CVPR 2027*
 
-<a href="https://kimodo-policy.github.io/script/" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">🌐 Project Page</a><a href="https://github.com/kimodo-policy/kimodo-policy.github.io/releases/download/web-v1/main_arxiv.copy.pdf" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">📑 PDF</a>
+<a href="https://kimodo-policy.github.io/" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">🌐 Project Page</a><a href="https://arxiv.org/abs/2611.11554" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">📄 arXiv</a><a href="https://github.com/kimodo-policy/kimodo-policy" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">💻 Code</a>
 
-- Kimodo-Policy builds a humanoid vision-language-action policy on top of a pretrained text-to-motion model, so the policy starts from whole-body motion priors instead of learning coordination from scratch. Actions are generated in three stages (root → body → hand). With 678M parameters (92M trainable), it reaches **72.14%** overall success on HumanoidArena, best or joint-best results on six of eight SIMPLE tasks, and **60%** mean success on real-world loco-manipulation tasks.
+- Kimodo-Policy builds a humanoid vision-language-action policy on top of a pretrained text-to-motion model, so the policy starts from whole-body motion priors instead of learning coordination from scratch. Actions are generated in three stages (root → body → hand). With 678M parameters (92M trainable), it reaches **72.14%** overall success on HumanoidArena and best or joint-best results on six of eight SIMPLE tasks.
+- **My contribution:** I helped deploy the policy on a Unitree G1 and evaluate it across eight tasks with ten trials per task. VLA pretraining raised mean success from **45% to 60%**.
 </div>
 </div>
 
@@ -50,13 +83,14 @@ Yunheng Wang\*, Jiaxi Zhang\*, Wei Lu\*, Yuetong Fang, Taowen Wang, Yixiao Feng,
 
 **LumiBench: Benchmarking Illumination Robustness in Robotic Manipulation Policies**
 
-… **<u>Mingqian Zhou</u>** … &nbsp;<span style="font-size:.88em;color:#777;">(full author list withheld during anonymous review)</span>
+… **<u>Mingqian Zhou</u>** (co-first author) … &nbsp;<span style="font-size:.88em;color:#777;">(full author list withheld during anonymous review)</span>
 
-*Under review, 2026*
+*Under review at ICRA 2027*
 
 <a href="https://victor-roboneo.github.io/LumiBench/" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">🌐 Project Page</a>
 
 - LumiBench sorts lighting changes by physical mechanism (intensity, color, uneven lighting, flicker, moving shadows) and tests each one against the same rollout under normal light. Built on RoboTwin 2.0 with five policy families and ten tasks, plus real-robot checks. Robustness depends heavily on the policy, task, and lighting type: OpenVLA-OFT keeps **88.3%** of its normal-light success under perturbation, while FastWAM keeps **46.1%** despite scoring higher under normal light.
+- **My contribution:** I co-designed the physical evaluation protocol and led **768 trials** on an ARX X5 across two policies, three tasks and eight lighting conditions.
 </div>
 </div>
 
@@ -173,11 +207,19 @@ Project Leader, *Prof. Wentao Jiang*, NWPU · Jun. 2022 – Dec. 2023
 </div>
 </div>
 <div class="inst">
+<div class="inst-logo"><img src="images/logos/cambridge.png" alt="University of Cambridge logo"></div>
+<div class="inst-text">
+<div class="inst-name">Leverhulme Centre for the Future of Intelligence, University of Cambridge</div>
+<div class="inst-line"><b>2026.09 – Present</b> · <i>Research Assistant (remote)</i> with Prof. José Hernández-Orallo</div>
+<div class="inst-line">I lead a study of robot policy success on unseen tasks. Across 88 short RoboCasa365 tasks and four policies, adding task-demand ratings to a training-coverage baseline lowered its cross-validated mean Brier score from 0.2221 to 0.2005.</div>
+</div>
+</div>
+<div class="inst">
 <div class="inst-logo"><img src="images/logos/hkust-gz.png" alt="HKUST(GZ) logo"></div>
 <div class="inst-text">
 <div class="inst-name"><a href="https://www.hkust-gz.edu.cn/">The Hong Kong University of Science and Technology (Guangzhou)</a></div>
-<div class="inst-line"><b>2025.01 – 2025.09</b> · <i>Research Assistant</i></div>
-<div class="inst-line">Humanoid whole-body control</div><div class="inst-line">Advisor: <a href="https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=97">Prof. Renjing Xu</a></div>
+<div class="inst-line"><b>2025.01 – 2026.09</b> · <i>Research Assistant</i></div>
+<div class="inst-line">Humanoid whole-body control, loco-manipulation and real-robot evaluation</div><div class="inst-line">Advisor: <a href="https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=97">Prof. Renjing Xu</a></div>
 </div>
 </div>
 
@@ -187,7 +229,7 @@ Project Leader, *Prof. Wentao Jiang*, NWPU · Jun. 2022 – Dec. 2023
 <div class="inst-logo"><img src="images/logos/cambridge.png" alt="University of Cambridge logo"></div>
 <div class="inst-text">
 <div class="inst-name"><a href="https://www.cam.ac.uk/">University of Cambridge</a></div>
-<div class="inst-line"><b>2025.09 – 2026.06</b> · <i>MPhil in Advanced Computer Science</i></div>
+<div class="inst-line"><b>2025.09 – 2026.07</b> · <i>MPhil in Advanced Computer Science</i></div>
 <div class="inst-line"><a href="https://www.cst.cam.ac.uk/">Department of Computer Science and Technology</a></div><div class="inst-line">Supervisors: <a href="https://www.cl.cam.ac.uk/~pl219/">Prof. Pietro Liò</a> and <a href="https://www.proroklab.org/people/amanda-prorok/">Prof. Amanda Prorok</a></div>
 </div>
 </div>
