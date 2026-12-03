@@ -31,7 +31,10 @@ My CV is available [**here**](/images/Mingqian_Zhou_CV.pdf).
 # 📝 Papers & Preprints
 {: #publications}
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/embo-harness.webp' alt="Franka arm holding a pen over a drawing board" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div>
+<div class="badge badge-above-figure">arXiv 2026</div>
+<a class="image-popup" href="images/embo-harness-pipeline.webp"><img src="images/embo-harness-pipeline.webp" alt="Embo-Harness pipeline: camera views and an instruction feed a frontier model that can call a VLA and a multi-action tool to control the arm." width="100%"></a>
+</div></div>
 <div class='paper-box-text' markdown="1">
 
 **Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness**
@@ -47,7 +50,10 @@ Xiao-Ming Wu, Kang Liao, Yuexiao Ma, Taolin Zhang, **<u>Mingqian Zhou</u>**, Nuo
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/tacinf.webp' alt="Two views of the Tacumi handheld gripper used to collect tactile demonstrations" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div>
+<div class="badge badge-above-figure">arXiv 2026</div>
+<a class="image-popup" href="images/tacinf-vtla-pipeline.webp"><img src="images/tacinf-vtla-pipeline.webp" alt="Tacinf VTLA pipeline: visual, tactile, language, force and robot-state inputs are encoded to predict force and position commands." width="100%"></a>
+</div></div>
 <div class='paper-box-text' markdown="1">
 
 **Tacinf: A Unified Tactile Infrastructure for Robot Manipulation**
@@ -204,14 +210,6 @@ Project Leader, *Prof. Wentao Jiang*, NWPU · Jun. 2022 – Dec. 2023
 <div class="inst-name"><a href="https://www.ntu.edu.sg/">Nanyang Technological University</a></div>
 <div class="inst-line"><b>2026.10 – Present</b> · <i>Research Engineer</i></div>
 <div class="inst-line"><a href="https://www.mmlab-ntu.com/">MMLab@NTU</a></div><div class="inst-line">Supervisor: <a href="https://www.mmlab-ntu.com/person/ccloy/">Prof. Chen Change Loy</a></div>
-</div>
-</div>
-<div class="inst">
-<div class="inst-logo"><img src="images/logos/cambridge.png" alt="University of Cambridge logo"></div>
-<div class="inst-text">
-<div class="inst-name">Leverhulme Centre for the Future of Intelligence, University of Cambridge</div>
-<div class="inst-line"><b>2026.09 – Present</b> · <i>Research Assistant (remote)</i> with Prof. José Hernández-Orallo</div>
-<div class="inst-line">I lead a study of robot policy success on unseen tasks. Across 88 short RoboCasa365 tasks and four policies, adding task-demand ratings to a training-coverage baseline lowered its cross-validated mean Brier score from 0.2221 to 0.2005.</div>
 </div>
 </div>
 <div class="inst">
