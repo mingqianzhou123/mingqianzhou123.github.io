@@ -31,6 +31,32 @@ My CV is available [**here**](/images/Mingqian_Zhou_CV.pdf).
 # 📝 Papers & Preprints
 {: #publications}
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/lumibench.png' alt="LumiBench" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**LumiBench: Benchmarking Illumination Robustness in Robotic Manipulation Policies**
+
+Y. Pang, H. Gu, **<u>Mingqian Zhou</u>**, B. Cai, T. Wang, X. Chen, W. Zhang, Z. Liang, Y. Yan, and R. Xu
+
+*Under review at ICRA 2027*
+
+<a href="https://victor-roboneo.github.io/LumiBench/" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">🌐 Project Page</a>
+
+- LumiBench sorts lighting changes by physical mechanism (intensity, color, uneven lighting, flicker, moving shadows) and tests each one against the same rollout under normal light. Built on RoboTwin 2.0 with five policy families and ten tasks, plus real-robot checks. Robustness depends heavily on the policy, task, and lighting type: OpenVLA-OFT keeps **88.3%** of its normal-light success under perturbation, while FastWAM keeps **46.1%** despite scoring higher under normal light.
+- **My contribution:** I co-designed the physical evaluation protocol and led **768 trials** on an ARX X5 across two policies, three tasks and eight lighting conditions.
+</div>
+</div>
+
+<div class='paper-box'><div markdown="1">
+
+**TACT-Glove: Tactile Assistance for Contact-Rich Dexterous Teleoperation**
+
+Ziye Luo, **<u>Mingqian Zhou</u>**, Yu Zhang, Shibiao Li, Sibo Cheng, Yukui Qiu, and Yanchao Yang
+
+*Stage 1 extended abstract submitted to RSS 2027.*
+
+</div></div>
+
 <div class='paper-box'><div class='paper-box-image'><div>
 <div class="badge badge-above-figure">arXiv 2026</div>
 <a class="image-popup" href="images/embo-harness-pipeline.webp"><img src="images/embo-harness-pipeline.webp" alt="Embo-Harness pipeline: camera views and an instruction feed a frontier model that can call a VLA and a multi-action tool to control the arm." width="100%"></a>
@@ -41,12 +67,44 @@ My CV is available [**here**](/images/Mingqian_Zhou_CV.pdf).
 
 Xiao-Ming Wu, Kang Liao, Yuexiao Ma, Taolin Zhang, **<u>Mingqian Zhou</u>**, Nuo Chen, Ziming Li, Yihang Luo, Rui Li, Zhonghua Wu, Tianyu Xie, Xiawu Zheng, Zhongang Cai, Zhi Hou, Chen Change Loy
 
-*arXiv preprint, 2026 · Under review at CVPR 2027*
+*arXiv:2611.31201 · Under review at CVPR 2027*
 
 <a href="https://dravenalg.github.io/projects/Embo-Harness/" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">🌐 Project Page</a><a href="https://arxiv.org/abs/2611.31201" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">📄 arXiv</a><a href="https://github.com/DravenALG/Embo-Harness" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">💻 Code</a>
 
 - How should a frontier model see, plan and act when it controls a robot? We varied its camera views, action representation and tool access. The resulting system achieved an **83.3%** success rate on RoboLab-120.
 - **My contribution:** I ran all the real-robot experiments on a Franka arm. Using camera feedback and arm and gripper tools, the system completed **15 of 20 zero-shot trials** across block stacking, fruit packing, dish washing and flower arranging.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/kimodo.png' alt="Kimodo-Policy" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Kimodo-Policy: Learning Kinematic Action Models for Humanoid Loco-Manipulation**
+
+Yunheng Wang\*, Jiaxi Zhang\*, Wei Lu\*, Yuetong Fang, Taowen Wang, Yixiao Feng, Shuning Zhang, Junzhe Xu, Yichi Wang, Zizhao Yuan, Kailun Huang, Lusong Li, **<u>Mingqian Zhou</u>**, Zecui Zeng, Renjing Xu &nbsp;<span style="font-size:.88em;color:#777;">(\*equal contribution; Zecui Zeng and Renjing Xu, corresponding authors)</span>
+
+*arXiv:2611.11554 · Under review at CVPR 2027*
+
+<a href="https://kimodo-policy.github.io/" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">🌐 Project Page</a><a href="https://arxiv.org/abs/2611.11554" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">📄 arXiv</a><a href="https://github.com/kimodo-policy/kimodo-policy" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">💻 Code</a>
+
+- Kimodo-Policy builds a humanoid vision-language-action policy on top of a pretrained text-to-motion model, so the policy starts from whole-body motion priors instead of learning coordination from scratch. Actions are generated in three stages (root → body → hand). With 678M parameters (92M trainable), it reaches **72.14%** overall success on HumanoidArena and best or joint-best results on six of eight SIMPLE tasks.
+- **My contribution:** I helped deploy the policy on a Unitree G1 and evaluate it across eight tasks with ten trials per task. VLA pretraining raised mean success from **45% to 60%**.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Manuscript</div><img src='images/dream2act.png' alt="Dream2Act" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Beyond Retargeting: Robot-Centric Video Hallucination for Zero-Shot Humanoid Interaction (Dream2Act)**
+
+W. Xu, J. Li, Y. Gu, B. Yang, H. Chen, S. Lin, **<u>Mingqian Zhou</u>**, J. Tan, Q. Wu, X. Jiang, T. Wang, J. Wen, Q. Liang, J. Zhang, C. Fang, and R. Xu
+
+*Manuscript, 2026*
+
+<a href="https://wesleyxu224.github.io/Dream2Act/" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">🌐 Project Page</a><a href="https://arxiv.org/abs/2603.19709" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">Related preprint · arXiv:2603.19709</a><a href="https://wesleyxu224.github.io/Dream2Act/static/pdfs/dream2act.pdf" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">Preprint PDF</a><a href="https://github.com/WesleyXu224/Dream2Act_Code" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">💻 Code</a>
+
+- Dream2Act uses video generation models as zero-shot physical simulators, hallucinating interaction video in the robot's own morphology from a single third-person image — sidestepping the morphology gap of human-to-robot retargeting. Evaluated on the Unitree G1 across four whole-body interaction tasks, it reaches **37.5%** overall task success vs **0%** for retargeting baselines.
+- **My contribution:** I led the real-world deployment on the Unitree G1 — building the on-robot execution pipeline (global-trajectory solver + constrained IK) and running the hardware experiments.
 </div>
 </div>
 
@@ -68,37 +126,7 @@ Qiwei Wu\*, Xiangyu Chen\*, Xin Xiang\*, Rui Zhang\*, Yihang Kang, Weiran Chen, 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/kimodo.png' alt="Kimodo-Policy" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-**Kimodo-Policy: Learning Kinematic Action Models for Humanoid Loco-Manipulation**
-
-Yunheng Wang\*, Jiaxi Zhang\*, Wei Lu\*, Yuetong Fang, Taowen Wang, Yixiao Feng, Shuning Zhang, Junzhe Xu, Yichi Wang, Zizhao Yuan, Kailun Huang, Lusong Li, **<u>Mingqian Zhou</u>**, Zecui Zeng, Renjing Xu &nbsp;<span style="font-size:.88em;color:#777;">(\*equal contribution; Zecui Zeng and Renjing Xu, corresponding authors)</span>
-
-*arXiv preprint, 2026 · Under review at CVPR 2027*
-
-<a href="https://kimodo-policy.github.io/" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">🌐 Project Page</a><a href="https://arxiv.org/abs/2611.11554" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">📄 arXiv</a><a href="https://github.com/kimodo-policy/kimodo-policy" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">💻 Code</a>
-
-- Kimodo-Policy builds a humanoid vision-language-action policy on top of a pretrained text-to-motion model, so the policy starts from whole-body motion priors instead of learning coordination from scratch. Actions are generated in three stages (root → body → hand). With 678M parameters (92M trainable), it reaches **72.14%** overall success on HumanoidArena and best or joint-best results on six of eight SIMPLE tasks.
-- **My contribution:** I helped deploy the policy on a Unitree G1 and evaluate it across eight tasks with ten trials per task. VLA pretraining raised mean success from **45% to 60%**.
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/lumibench.png' alt="LumiBench" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-**LumiBench: Benchmarking Illumination Robustness in Robotic Manipulation Policies**
-
-… **<u>Mingqian Zhou</u>** (co-first author) … &nbsp;<span style="font-size:.88em;color:#777;">(full author list withheld during anonymous review)</span>
-
-*Under review at ICRA 2027*
-
-<a href="https://victor-roboneo.github.io/LumiBench/" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">🌐 Project Page</a>
-
-- LumiBench sorts lighting changes by physical mechanism (intensity, color, uneven lighting, flicker, moving shadows) and tests each one against the same rollout under normal light. Built on RoboTwin 2.0 with five policy families and ten tasks, plus real-robot checks. Robustness depends heavily on the policy, task, and lighting type: OpenVLA-OFT keeps **88.3%** of its normal-light success under perturbation, while FastWAM keeps **46.1%** despite scoring higher under normal light.
-- **My contribution:** I co-designed the physical evaluation protocol and led **768 trials** on an ARX X5 across two policies, three tasks and eight lighting conditions.
-</div>
-</div>
+# 🔬 Research Experience
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">In Prep</div><img src='images/gear.png' alt="GEAR" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -112,24 +140,6 @@ Yunheng Wang\*, Jiaxi Zhang\*, Wei Lu\*, Yuetong Fang, Taowen Wang, Yixiao Feng,
 - GEAR studies *when* expensive LLM-based graph verification is actually worth calling for functional 3D scene-graph grounding. It pairs a structured graph prior with a validation-frozen router that invokes the LLM verifier only when it helps — reaching **0.7075** overall R@1 while keeping verifier calls low (**58.1%** verifier invocation, ≈**14.7%** normalized API cost). I also built **FunGraph-Bench**, a 1,412-query benchmark over SceneFun3D and 3DSSG with target, anchor, supporting-edge, and same-label-distractor annotations.
 </div>
 </div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/dream2act.png' alt="Dream2Act" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-**Dream2Act: Morphology-Consistent Humanoid Interaction through Robot-Centric Video Synthesis**
-
-Weisheng Xu\*, Jian Li\*, Yi Gu, Bin Yang, Haodong Chen, Shuyi Lin, **<u>Mingqian Zhou</u>**, et al. &nbsp;<span style="font-size:.88em;color:#777;">(\*equal contribution; Renjing Xu, corresponding author)</span>
-
-*arXiv 2026 (arXiv:2603.19709)*
-
-<a href="https://wesleyxu224.github.io/Dream2Act/" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">🌐 Project Page</a><a href="https://arxiv.org/abs/2603.19709" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">📄 arXiv</a><a href="https://wesleyxu224.github.io/Dream2Act/static/pdfs/dream2act.pdf" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">📑 PDF</a><a href="https://github.com/WesleyXu224/Dream2Act_Code" style="display:inline-block;padding:1px 11px;margin:3px 6px 3px 0;border:1px solid #00369f;border-radius:6px;color:#00369f;font-size:.84em;font-weight:600;text-decoration:none;">💻 Code</a>
-
-- Dream2Act uses video generation models as zero-shot physical simulators, hallucinating interaction video in the robot's own morphology from a single third-person image — sidestepping the morphology gap of human-to-robot retargeting. Evaluated on the Unitree G1 across four whole-body interaction tasks, it reaches **37.5%** overall task success vs **0%** for retargeting baselines.
-- **My contribution:** I led the real-world deployment on the Unitree G1 — building the on-robot execution pipeline (global-trajectory solver + constrained IK) and running the hardware experiments.
-</div>
-</div>
-
-# 🔬 Research Experience
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">HKUST(GZ) · 2025</div><img src='images/humanoid_wbc.png' alt="Humanoid WBC" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
